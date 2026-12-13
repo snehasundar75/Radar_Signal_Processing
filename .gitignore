@@ -1,0 +1,19 @@
+# Python virtual environment & caches
+other_files/RSP/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large raw data directory (2.1 GB)
+other_files/data2/
+
+# Exceeds GitHub 100 MB file size limit (115.8 MB)
+resources/documents/Dyuthi T-2656.pdf
+
+# OS / Editor junk
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*

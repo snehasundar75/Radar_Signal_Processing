@@ -1,0 +1,9 @@
+IEEE GEOSCIENCE AND REMOTE SENS ING LETTERS, VOL. 13, NO. 7, JULY 2016 1027
+Technical Aspects of 205 MHz VHF Mini Wind
+Proﬁler Radar for Tropospheric Probing
+Titu K. Samson, Ajil Kottayil, Manoj M. G., Binoy Babu B., Rakesh V ., Rejoy Rebello,
+V asudevan K., Mohanan P ., Santosh K. R., and Mohankumar K.
+Abstract—Wind proﬁler radars (WPRs) are the state-of-the-art
+technology used for continuous remote sensing of 3-D wind struc-
+tures from near surfaces to a height of about 20 km. Depending
+on the

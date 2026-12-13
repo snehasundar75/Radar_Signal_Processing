@@ -1,0 +1,6 @@
+[submodule "code/codes_rsp/ST-Radar-Data-Processing"]
+	path = code/codes_rsp/ST-Radar-Data-Processing
+	url = https://github.com/roopeshor/ST-Radar-Data-Processing.git
+[submodule "code/roopeshor_repo"]
+	path = code/roopeshor_repo
+	url = https://github.com/roopeshor/Radar-Signal-Processing.git
